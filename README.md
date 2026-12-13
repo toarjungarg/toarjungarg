@@ -1,10 +1,11 @@
 # Arjun Garg
 
-First-year Mechatronics Engineering student at the University of Waterloo, looking for a Summer 2027 co-op in software, electrical, or mechanical engineering.
-
 Most of what I've built so far has been small vehicles and robots, and most of what I've learned came from working out why they've stopped working. Lately I've also been writing software tools I use every day.
 
-[Website](https://arjungarg.me) · [LinkedIn](https://www.linkedin.com/in/toarjungarg/) · arjun.garg@uwaterloo.ca
+[Website](https://arjungarg.me)\
+[LinkedIn](https://www.linkedin.com/in/toarjungarg/)\
+[Resume](https://arjungarg.me/resume/Arjun_Garg_Resume.pdf)\
+arjun.garg@uwaterloo.ca
 
 ### What I'm working on
 
@@ -46,11 +47,3 @@ I worked on the drive shaft and helped track down intermittent failures across t
 ### Outside engineering
 
 I founded [CandyForKids.org](https://candyforkids.org) in 2016 to get excess Halloween candy to children in developing countries. It started with me giving away my own leftover candy on family trips. Now it has donation boxes across the GTA and does international distributions every year, with 2,000+ candy bags donated so far. I still run it part-time from Waterloo.
-
-### Tools
-
-**Mechanical:** SolidWorks, ANSYS, AutoCAD, 3D printing
-
-**Electrical:** KiCad, soldering, Arduino, breadboarding, Altium (learning)
-
-**Software:** C++, Python, JavaScript, TypeScript, HTML/CSS, SQL, Git, MATLAB (learning)
